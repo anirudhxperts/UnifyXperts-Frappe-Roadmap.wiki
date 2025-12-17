@@ -1,6 +1,6 @@
 # Frappe Roadmap
 
-## Resource's Link
+## Resource Links
 
 | Resource (Title + Link) | What it contains |
 |-------------------------|------------------|
