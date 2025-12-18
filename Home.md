@@ -16,9 +16,110 @@
 
 ---
 
-## Frappe Architecture
-1. Sites
- An site is an isolated environment that contains:
- - Its own database
- - Its own configuration
- - Its own users & data
+## 🏗️ Frappe Architecture
+
+### 1️⃣ Sites
+**A site is an isolated environment that contains:**
+- Its own database
+- Its own configuration
+- Its own users & data
+
+**Examples:**
+- `site1.local`
+- `site2.local`
+
+**Key Points:**
+- One Frappe bench can host multiple sites
+- Each site is independent
+- Same app can run on multiple sites
+
+---
+
+### 2️⃣ Apps
+**Apps contain custom business logic.**
+
+**Common Apps:**
+- `frappe` → Core framework (mandatory)
+- `erpnext` → ERPNext features (optional)
+- `custom_app` → Custom business logic
+
+**What apps contain:**
+- **DocTypes** → Database schema / tables
+- **Server Scripts** → Backend logic
+- **Client Scripts** → UI logic
+- **Reports** → Dashboards & reports
+- **Hooks** → App-level configuration
+- **Patches** → Database / logic migrations
+- **modules.txt** → App modules definition
+
+**Note:**
+- Never modify core apps directly (extend instead)
+
+---
+
+### 3️⃣ Web Request Flow (Node + Werkzeug)
+
+#### 🔹 Node (Frontend Asset Server)
+- Serves JS, CSS, and build assets
+- Handles WebSocket (real-time updates)
+- Used mainly for UI and realtime features
+
+#### 🔹 Werkzeug (Python Web Server)
+- Handles HTTP requests
+- Executes Python code
+- Processes API calls
+- Connects to the database
+
+---
+
+### 4️⃣ Redis (Fast In-Memory Store)
+
+Redis is used for speed and async operations.
+
+**Redis is used for:**
+- Background job queue
+- Cache (DocType metadata, permissions)
+- Session storage
+- Real-time events
+
+---
+
+### 5️⃣ Background Jobs (Async Workers)
+
+Some tasks should not block user requests.
+
+**Examples:**
+- Sending emails
+- Large API integrations
+- Report generation
+- Data sync jobs
+
+---
+
+### 6️⃣ Python Virtual Environment
+
+This is where all Python dependencies live.
+
+**Includes:**
+- Frappe framework
+- ERPNext
+- Custom apps
+- External libraries
+
+**Benefits:**
+- Isolated dependencies
+- No system-level conflicts
+- Easier upgrades
+
+---
+
+### 7️⃣ Database (MariaDB / PostgreSQL)
+
+Each site connects to one database.
+
+**Stores:**
+- DocType records
+- Users
+- Permissions
+- Transactions
+- Logs
