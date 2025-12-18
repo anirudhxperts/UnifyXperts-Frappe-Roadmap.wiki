@@ -18,6 +18,7 @@
 
 ## Frappe Architecture
 1. Sites
-```text
-Test
-```
+ An site is an isolated environment that contains:
+ - Its own database
+ - Its own configuration
+ - Its own users & data
