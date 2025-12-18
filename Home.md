@@ -17,6 +17,7 @@
 ---
 
 ## 🏗️ Frappe Architecture
+![Frappe Architecture](https://docs.frappe.io/files/architecture.png)
 
 ### 1️⃣ Sites
 **A site is an isolated environment that contains:**
