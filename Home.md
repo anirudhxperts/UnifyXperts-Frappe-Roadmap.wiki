@@ -13,3 +13,11 @@
 | [Frappe GitHub Repo](https://github.com/frappe/frappe) | Frappe framework source code, issues, pull requests, and examples |
 | [ERPNext GitHub Repo](https://github.com/frappe/erpnext) | ERPNext source code, module structure, and real-world implementations |
 | [Python API Script's](https://manual.buildwithhussain.com/cheatsheets/script-python-api/) | Python scripts available in Frappe |
+
+---
+
+## Frappe Architecture
+1. Sites
+```text
+Test
+```
