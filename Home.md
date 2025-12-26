@@ -147,7 +147,7 @@ They are written in Python and handle business logic.
 - Create or update documents
 - Run background or scheduled jobs
 
-## Client Script
+### Client Script
 
 Client Scripts run in the browser.
 They are written in JavaScript and handle UI behavior.
@@ -163,7 +163,7 @@ They are written in JavaScript and handle UI behavior.
 - Auto-fill values
 - Validate user input
 
-## Comparison
+### Comparison
 
 | Feature | Server Script | Client Script |
 |------|--------------|--------------|
