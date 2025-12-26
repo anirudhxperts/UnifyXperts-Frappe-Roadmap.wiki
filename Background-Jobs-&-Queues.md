@@ -70,7 +70,7 @@ frappe.enqueue(
 
 ---
 
-### Use:
+### Use
 
 - short for quick jobs
 - long for heavy jobs (reports, imports)
@@ -83,7 +83,7 @@ frappe.enqueue(
 bench worker
 ```
 
-### Run workers for all queues:
+### Run workers for all queues
 
 ```bash
 bench worker --queue short,default,long
@@ -93,7 +93,7 @@ bench worker --queue short,default,long
 
 Frappe can run background jobs automatically at fixed times.
 
-### Enable the scheduler:
+### Enable the scheduler
 
 ```bash
 bench enable-scheduler
