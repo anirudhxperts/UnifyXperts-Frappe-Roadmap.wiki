@@ -131,7 +131,7 @@ Each site connects to one database.
 ---
 
 ##  Server Scripts vs Client Scripts
-## Server Script
+### Server Script
 
 Server Scripts run on the backend (server).
 They are written in Python and handle business logic.
