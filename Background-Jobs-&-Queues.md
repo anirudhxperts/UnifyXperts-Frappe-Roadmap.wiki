@@ -9,16 +9,12 @@ Examples:
 - Importing large data
 - Calling external APIs
 
----
-
-### Why Background Jobs Are Important
+## Why Background Jobs Are Important
 
 - Keeps the app fast and responsive
 - Avoids request timeout errors
 - Handles long or heavy operations safely
 - Allows tasks to run automatically
-
----
 
 ## Queue
 
@@ -30,9 +26,7 @@ Common queues in Frappe:
 - `default` – normal tasks (most common)
 - `long` – heavy or slow tasks
 
----
-
-### Simple Example: Enqueue a Job
+## Simple Example: Enqueue a Job
 
 Use `frappe.enqueue()` to run a function in the background.
 
@@ -44,9 +38,7 @@ frappe.enqueue(
 
 This will run send_email() in the background using the default queue.
 
----
-
-### Creating a Background Task
+## Creating a Background Task
 
 - Create a Python function for your job.
 
@@ -57,7 +49,7 @@ def send_email():
     print("Email sent in background")
 ```
 
-### Choosing a Queue
+## Choosing a Queue
 
 You can specify which queue to use:
 
@@ -68,9 +60,7 @@ frappe.enqueue(
 )
 ```
 
----
-
-### Use
+## Use
 
 - short for quick jobs
 - long for heavy jobs (reports, imports)
@@ -89,7 +79,7 @@ bench worker
 bench worker --queue short,default,long
 ```
 
-### Scheduled Background Jobs
+## Scheduled Background Jobs
 
 Frappe can run background jobs automatically at fixed times.
 
@@ -116,9 +106,7 @@ def daily_task():
     print("This runs every day")
 ```
 
----
-
-### When Should You Use Background Jobs?
+## When Should You Use Background Jobs?
 
 Use background jobs when:
 
