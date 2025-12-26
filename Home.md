@@ -170,6 +170,7 @@ They are written in JavaScript and handle UI behavior.
 | Runs On | Server | Browser |
 | Language | Python | JavaScript |
 | Database Access | Yes | No |
+| Security        | High | Low |
 
 
 
