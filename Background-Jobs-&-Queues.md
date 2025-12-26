@@ -77,7 +77,7 @@ frappe.enqueue(
 - Running Background Workers
 - Background jobs are processed by workers.
 
-### Start a worker using:
+### Start a worker
 
 ```bash
 bench worker
