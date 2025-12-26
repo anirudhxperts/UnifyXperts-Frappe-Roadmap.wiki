@@ -128,3 +128,7 @@ Each site connects to one database.
 ### Simple Flow Diagram
 <img width="687" height="1024" alt="image" src="https://github.com/user-attachments/assets/b54f7c3b-e30b-445c-87d7-d2273d3c050d" />
 
+---
+##  Server Scripts vs Client Scripts
+
+
