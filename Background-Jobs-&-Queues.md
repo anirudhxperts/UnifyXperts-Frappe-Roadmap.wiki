@@ -44,6 +44,8 @@ frappe.enqueue(
 
 This will run send_email() in the background using the default queue.
 
+---
+
 ### Creating a Background Task
 
 - Create a Python function for your job.
@@ -57,7 +59,7 @@ def send_email():
 
 ### Choosing a Queue
 
-- You can specify which queue to use:
+You can specify which queue to use:
 
 ```python
 frappe.enqueue(
@@ -81,8 +83,6 @@ frappe.enqueue(
 bench worker
 ```
 
----
-
 ### Run workers for all queues:
 
 ```bash
@@ -93,7 +93,7 @@ bench worker --queue short,default,long
 
 Frappe can run background jobs automatically at fixed times.
 
-Enable the scheduler:
+### Enable the scheduler:
 
 ```bash
 bench enable-scheduler
@@ -108,8 +108,6 @@ scheduler_events = {
     ]
 }
 ```
-
----
 
 ### Example Scheduled Task
 
