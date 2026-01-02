@@ -14,6 +14,7 @@
 | [ERPNext GitHub Repo](https://github.com/frappe/erpnext) | ERPNext source code, module structure, and real-world implementations |
 | [Python API Script's](https://manual.buildwithhussain.com/cheatsheets/script-python-api/) | Python scripts available in Frappe |
 | [Frappe Installation](https://docs.frappe.io/framework/user/en/installation) | Frappe and Bench manual installation |
+| [Frappe Quick Installation](https://github.com/flexcomng/erpnext_quick_install) | Unattended Install Script for ERPNext |
 ---
 
 ## 🏗️ Frappe Architecture
