@@ -183,5 +183,38 @@ Without allow_guest=True, Frappe will return:
 ```bash
 403 Not Permitted
 ```
-
 ---
+
+## 10. Permissions & Security
+
+* Resource API follows DocType permissions
+
+* Method API follows User permissions
+
+* Use permission checks if needed
+
+Example:
+
+```python
+frappe.has_permission("Sales Order", "read")
+```
+---
+
+## 11. Error Handling
+```python
+frappe.throw("Something went wrong")
+```
+---
+
+## 12 Best Practices
+
+* Prefer Token Authentication
+
+* Validate input data
+
+* Avoid allow_guest=True unless required
+
+* Use background jobs for heavy operations
+
+* Log API errors properly
+
